@@ -1,0 +1,41 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:BugDemo.ViewModels"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+		xmlns:atom="https://atomui.net"
+		x:Class="BugDemo.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Icon="/Assets/avalonia-logo.ico"
+        Title="BugDemo">
+
+    <Design.DataContext>
+        <!-- This only sets the DataContext for the previewer in an IDE,
+             to set the actual DataContext for runtime, set the DataContext property in code (look at App.axaml.cs) -->
+        <vm:MainWindowViewModel/>
+    </Design.DataContext>
+
+	<atom:DataGrid ItemsSource="{Binding DataList}" SelectionMode="Extended">
+		<atom:DataGrid.ColumnGroups>
+			<atom:DataGridSelectionColumn></atom:DataGridSelectionColumn>
+			<atom:DataGridTextColumn Header="ID" Binding="{Binding a1 }" Width="100"/>
+			<atom:DataGridTextColumn Header="Name" Binding="{Binding a2}" />
+			<atom:DataGridTextColumn Header="Age" Binding="{Binding a3}" Width="100"/>
+			<atom:DataGridTextColumn Header="Age" Binding="{Binding a4}" Width="100"/>
+			<atom:DataGridTextColumn Header="Age" Binding="{Binding a5}" Width="100"/>
+			<atom:DataGridTextColumn Header="Age" Binding="{Binding a6}" Width="100"/>
+			<atom:DataGridTextColumn Header="Age" Binding="{Binding a7}" Width="100"/>
+			<atom:DataGridTextColumn Header="Age" Binding="{Binding a8}" Width="100"/>
+			<atom:DataGridTextColumn Header="Age" Binding="{Binding a10}" Width="100"/>
+			<atom:DataGridTextColumn Header="Age" Binding="{Binding a10}" Width="100"/>
+			<atom:DataGridTextColumn Header="Age" Binding="{Binding a10}" Width="100"/>
+			<atom:DataGridTextColumn Header="Age" Binding="{Binding a10}" Width="100"/>
+			<atom:DataGridTextColumn Header="Age" Binding="{Binding a10}" Width="100"/>
+			<atom:DataGridTextColumn Header="Age" Binding="{Binding a10}" Width="100"/>
+			<atom:DataGridTextColumn Header="Age" Binding="{Binding a10}" Width="100"/>
+			<atom:DataGridTextColumn Header="Age" Binding="{Binding a10}" Width="100"/>
+			<atom:DataGridTextColumn Header="Age" Binding="{Binding a10}" Width="100"/>
+		</atom:DataGrid.ColumnGroups>
+	</atom:DataGrid>
+</Window>
